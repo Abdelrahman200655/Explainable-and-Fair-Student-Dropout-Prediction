@@ -49,10 +49,4 @@ The last notebook cell launches it (six pages: overview, model performance, SHAP
 * `share_mobile`, `n_mobile` and `n_web` are model features, so the model is not "unaware" of platform.
 * Scalability was measured on a single laptop only.
 
-## Reproducibility checklist
-- [x] Fixed random seeds (`random_state=42`)
-- [x] Main packages listed in `requirements.txt` (run `pip freeze > requirements-lock.txt` in your environment to pin exact versions)
-- [x] Student-level train/test split (one row per student)
-- [x] Data source and licence documented
-- [x] All steps runnable from the single notebook
-- [ ] Spark UI screenshots: add them to `results/spark_ui/` (not yet uploaded)
+
